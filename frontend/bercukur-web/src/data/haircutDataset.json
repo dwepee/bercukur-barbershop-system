@@ -1,0 +1,1748 @@
+{
+  "metadata": {
+    "version": "2.0-landing-demo",
+    "description": "Dataset rekomendasi potongan rambut pria berbasis 4 parameter inti untuk widget landing page bercukur.",
+    "weights": {
+      "face_shape": 0.35,
+      "hair_type": 0.25,
+      "hair_length": 0.2,
+      "vibe": 0.2
+    },
+    "parameters": {
+      "face_shape": [
+        {
+          "id": "oval",
+          "label": "Oval (Proporsional)",
+          "hint": "Panjang wajah sedikit lebih panjang dari lebar pipi, rahang membulat halus"
+        },
+        {
+          "id": "round",
+          "label": "Bulat",
+          "hint": "Lebar pipi dan panjang wajah hampir sama dengan kontur lembut"
+        },
+        {
+          "id": "square",
+          "label": "Kotak / Tegas",
+          "hint": "Garis rahang tegas dan lebar dahi sejajar dengan rahang"
+        },
+        {
+          "id": "oblong",
+          "label": "Panjang / Lonjong",
+          "hint": "Wajah tampak memanjang vertikal dengan dahi atau dagu lebih panjang"
+        },
+        {
+          "id": "diamond",
+          "label": "Wajik / Diamond",
+          "hint": "Tulang pipi paling lebar dengan dahi dan dagu lebih tirus"
+        },
+        {
+          "id": "heart",
+          "label": "Hati / Heart",
+          "hint": "Dahi lebih lebar lalu menyempit ke arah dagu"
+        }
+      ],
+      "hair_type": [
+        {
+          "id": "straight",
+          "label": "Lurus",
+          "hint": "Helai jatuh lurus tanpa lengkungan alami"
+        },
+        {
+          "id": "wavy",
+          "label": "Bergelombang",
+          "hint": "Membentuk ombak huruf S lembut saat agak panjang"
+        },
+        {
+          "id": "curly",
+          "label": "Keriting",
+          "hint": "Membentuk gulungan ikal jelas dan bervolume"
+        },
+        {
+          "id": "coily",
+          "label": "Ikal Rapat",
+          "hint": "Gulungan ikal kecil rapat dan mengembang ke atas"
+        }
+      ],
+      "hair_length": [
+        {
+          "id": "very_short",
+          "label": "Sangat Pendek",
+          "hint": "Hampir plontos / cepak tipis (buzz)"
+        },
+        {
+          "id": "short",
+          "label": "Pendek",
+          "hint": "Rapi di atas telinga, poni belum menyentuh alis"
+        },
+        {
+          "id": "medium",
+          "label": "Sedang",
+          "hint": "Poni mencapai alis/mata atau mulai menyentuh telinga"
+        },
+        {
+          "id": "long",
+          "label": "Panjang",
+          "hint": "Melewati telinga hingga tengkuk/sebahu"
+        }
+      ],
+      "vibe": [
+        {
+          "id": "clean",
+          "label": "Rapi & Bersih",
+          "hint": "Tampilan sharp, segar, dan praktis"
+        },
+        {
+          "id": "textured",
+          "label": "Santai & Bertekstur",
+          "hint": "Natural, bervolume, dan tidak kaku"
+        },
+        {
+          "id": "classic",
+          "label": "Klasik / Dewasa",
+          "hint": "Matang, formal, dan timeless"
+        },
+        {
+          "id": "bold",
+          "label": "Berani / Nyentrik",
+          "hint": "Kontras tinggi, ekspresif, dan anti-mainstream"
+        }
+      ]
+    }
+  },
+  "haircuts": [
+    {
+      "id": "classic-buzz-cut",
+      "name": "Classic Buzz Cut",
+      "category": "Short & Clean",
+      "tagline": "Super praktis, tegas, dan bebas ribet penataan harian",
+      "scores": {
+        "face_shape": {
+          "oval": 94,
+          "square": 92,
+          "diamond": 86,
+          "heart": 80,
+          "oblong": 74,
+          "round": 66
+        },
+        "hair_type": {
+          "straight": 90,
+          "wavy": 92,
+          "curly": 94,
+          "coily": 96
+        },
+        "hair_length": {
+          "very_short": 98,
+          "short": 90,
+          "medium": 72,
+          "long": 60
+        },
+        "vibe": {
+          "clean": 98,
+          "textured": 55,
+          "classic": 82,
+          "bold": 85
+        }
+      },
+      "combination_adjustments": [
+        {
+          "when": {
+            "face_shape": "round",
+            "vibe": "clean"
+          },
+          "delta": -10,
+          "reason": "Potongan sangat pendek tanpa volume atas menonjolkan kontur bulat pipi."
+        },
+        {
+          "when": {
+            "hair_type": "coily"
+          },
+          "delta": 6,
+          "reason": "Menghasilkan garis tepi (line-up) yang sangat presisi dan rapi."
+        }
+      ],
+      "why_by_face": {
+        "oval": "Mempertegas struktur wajah proporsional secara bersih tanpa perlu penataan.",
+        "square": "Menonjolkan garis rahang tegas dengan siluet maskulin yang rapi.",
+        "default": "Memberikan tampilan segar, ringkas, dan menonjolkan fitur wajah."
+      },
+      "barber_brief": "Clipper guard #2 atau #3 rata di atas dengan low/mid taper fade rapi di samping dan line-up natural.",
+      "maintenance": "2–3 minggu sekali",
+      "styling_effort": "Nol (± 0 menit, wash & go)"
+    },
+    {
+      "id": "induction-skin-buzz",
+      "name": "Skin Fade Buzz Cut",
+      "category": "Short & Clean",
+      "tagline": "Buzz cut kontras tinggi dengan gradasi skin fade bersih",
+      "scores": {
+        "face_shape": {
+          "oval": 92,
+          "square": 95,
+          "diamond": 88,
+          "heart": 82,
+          "oblong": 72,
+          "round": 68
+        },
+        "hair_type": {
+          "straight": 90,
+          "wavy": 92,
+          "curly": 95,
+          "coily": 97
+        },
+        "hair_length": {
+          "very_short": 98,
+          "short": 92,
+          "medium": 70,
+          "long": 55
+        },
+        "vibe": {
+          "clean": 96,
+          "textured": 50,
+          "classic": 70,
+          "bold": 92
+        }
+      },
+      "combination_adjustments": [
+        {
+          "when": {
+            "face_shape": "square",
+            "vibe": "bold"
+          },
+          "delta": 8,
+          "reason": "Kontras skin fade memperkuat struktur tulang rahang yang tegas."
+        }
+      ],
+      "why_by_face": {
+        "square": "Gradasi skin fade bersih menyatu dengan rahang tegas untuk kesan tajam.",
+        "oval": "Kontras samping tipis menjaga proporsi wajah tetap simetris.",
+        "default": "Tampilan paling tajam dan dingin dengan perawatan harian minimal."
+      },
+      "barber_brief": "Bagian atas guard #2, samping high/mid skin fade bersih dengan razor line-up di pelipis.",
+      "maintenance": "2 minggu sekali",
+      "styling_effort": "Nol (± 0 menit)"
+    },
+    {
+      "id": "classic-crew-cut",
+      "name": "Classic Crew Cut",
+      "category": "Short & Clean",
+      "tagline": "Pendek rapi dengan sedikit tinggi di bagian depan atas",
+      "scores": {
+        "face_shape": {
+          "oval": 95,
+          "round": 90,
+          "square": 92,
+          "heart": 86,
+          "diamond": 84,
+          "oblong": 76
+        },
+        "hair_type": {
+          "straight": 94,
+          "wavy": 90,
+          "curly": 80,
+          "coily": 72
+        },
+        "hair_length": {
+          "very_short": 82,
+          "short": 96,
+          "medium": 85,
+          "long": 70
+        },
+        "vibe": {
+          "clean": 95,
+          "textured": 74,
+          "classic": 94,
+          "bold": 65
+        }
+      },
+      "combination_adjustments": [
+        {
+          "when": {
+            "face_shape": "round",
+            "vibe": "clean"
+          },
+          "delta": 8,
+          "reason": "Sedikit ketinggian di depan membantu memanjangkan proporsi wajah bulat secara halus."
+        }
+      ],
+      "why_by_face": {
+        "round": "Sisi pendek tipis dan bagian depan sedikit terangkat memberi ilusi wajah lebih tirus.",
+        "square": "Menjaga kesan rapi formal tanpa membuat kepala terlihat terlalu kotak.",
+        "default": "Potongan serbaguna yang rapi untuk kerja, kuliah, maupun aktivitas harian."
+      },
+      "barber_brief": "Samping mid taper atau #1–#2 fade, bagian atas dipotong pendek bertahap lebih panjang ke arah poni depan.",
+      "maintenance": "3 minggu sekali",
+      "styling_effort": "Sangat ringan (± 1 menit)"
+    },
+    {
+      "id": "ivy-league-cut",
+      "name": "Ivy League Taper",
+      "category": "Short & Clean",
+      "tagline": "Crew cut versi lebih panjang di depan untuk belahan ringan",
+      "scores": {
+        "face_shape": {
+          "oval": 96,
+          "round": 88,
+          "square": 90,
+          "heart": 88,
+          "diamond": 86,
+          "oblong": 80
+        },
+        "hair_type": {
+          "straight": 95,
+          "wavy": 90,
+          "curly": 72,
+          "coily": 60
+        },
+        "hair_length": {
+          "very_short": 68,
+          "short": 96,
+          "medium": 90,
+          "long": 75
+        },
+        "vibe": {
+          "clean": 92,
+          "textured": 72,
+          "classic": 97,
+          "bold": 60
+        }
+      },
+      "combination_adjustments": [
+        {
+          "when": {
+            "vibe": "classic",
+            "hair_type": "straight"
+          },
+          "delta": 6,
+          "reason": "Rambut lurus memudahkan penyisiran rapi ke samping depan."
+        }
+      ],
+      "why_by_face": {
+        "oval": "Memberi kesan smart-casual yang bersih dan seimbang.",
+        "heart": "Belahan samping ringan menyeimbangkan dahi yang lebih lebar.",
+        "default": "Tampilan rapi ala kampus/kantoran yang tetap modern dan ringan."
+      },
+      "barber_brief": "Samping scissor taper atau low fade rapi, bagian atas ± 3–4 cm cukup untuk disisir miring ke depan.",
+      "maintenance": "3–4 minggu sekali",
+      "styling_effort": "Ringan (± 2 menit matte paste / cream ringan)"
+    },
+    {
+      "id": "caesar-cut",
+      "name": "Classic Caesar Cut",
+      "category": "Short & Clean",
+      "tagline": "Poni pendek horizontal dengan panjang atas seragam",
+      "scores": {
+        "face_shape": {
+          "oblong": 93,
+          "oval": 90,
+          "heart": 88,
+          "diamond": 86,
+          "square": 82,
+          "round": 76
+        },
+        "hair_type": {
+          "straight": 92,
+          "wavy": 88,
+          "curly": 84,
+          "coily": 80
+        },
+        "hair_length": {
+          "very_short": 86,
+          "short": 95,
+          "medium": 80,
+          "long": 65
+        },
+        "vibe": {
+          "clean": 92,
+          "textured": 78,
+          "classic": 88,
+          "bold": 74
+        }
+      },
+      "combination_adjustments": [
+        {
+          "when": {
+            "face_shape": "oblong"
+          },
+          "delta": 8,
+          "reason": "Poni pendek horizontal memotong panjang dahi secara visual sehingga wajah lebih proporsional."
+        }
+      ],
+      "why_by_face": {
+        "oblong": "Poni depan pendek mengurangi kesan wajah terlalu panjang dan menyamarkan dahi tinggi.",
+        "heart": "Garis poni rata menyeimbangkan proporsi dahi terhadap dagu.",
+        "default": "Potongan pendek klasik yang rapi dari segala sudut tanpa butuh banyak produk."
+      },
+      "barber_brief": "Panjang atas seragam ± 2–3 cm disisir ke depan membentuk poni rata pendek, samping low/mid fade.",
+      "maintenance": "3 minggu sekali",
+      "styling_effort": "Sangat ringan (± 1 menit)"
+    },
+    {
+      "id": "high-and-tight",
+      "name": "High & Tight Fade",
+      "category": "Short & Clean",
+      "tagline": "Samping tinggi super bersih dengan bagian atas singkat",
+      "scores": {
+        "face_shape": {
+          "oval": 90,
+          "square": 93,
+          "round": 86,
+          "diamond": 82,
+          "heart": 78,
+          "oblong": 70
+        },
+        "hair_type": {
+          "straight": 92,
+          "wavy": 90,
+          "curly": 90,
+          "coily": 92
+        },
+        "hair_length": {
+          "very_short": 95,
+          "short": 92,
+          "medium": 75,
+          "long": 60
+        },
+        "vibe": {
+          "clean": 97,
+          "textured": 60,
+          "classic": 80,
+          "bold": 86
+        }
+      },
+      "combination_adjustments": [
+        {
+          "when": {
+            "face_shape": "oblong"
+          },
+          "delta": -12,
+          "reason": "Samping yang dipangkas terlalu tinggi membuat wajah panjang tampak semakin sempit."
+        }
+      ],
+      "why_by_face": {
+        "square": "Menegaskan garis rahang dan tulang kepala secara bersih.",
+        "round": "Sisi tinggi yang rapat mengurangi lebar visual di bagian pelipis.",
+        "default": "Gaya tegas, adem, dan selalu terlihat rapi sepanjang hari."
+      },
+      "barber_brief": "High skin fade hingga dekat ubun-ubun, sisakan bagian atas pendek rapi ± 1,5–2,5 cm.",
+      "maintenance": "2–3 minggu sekali",
+      "styling_effort": "Nol – sangat ringan (± 1 menit)"
+    },
+    {
+      "id": "textured-french-crop",
+      "name": "Textured French Crop",
+      "category": "Textured & Modern",
+      "tagline": "Samping bersih dengan tekstur poni acak natural di depan",
+      "scores": {
+        "face_shape": {
+          "round": 95,
+          "oval": 92,
+          "square": 88,
+          "oblong": 90,
+          "diamond": 86,
+          "heart": 85
+        },
+        "hair_type": {
+          "straight": 88,
+          "wavy": 97,
+          "curly": 86,
+          "coily": 74
+        },
+        "hair_length": {
+          "very_short": 62,
+          "short": 96,
+          "medium": 92,
+          "long": 74
+        },
+        "vibe": {
+          "clean": 86,
+          "textured": 98,
+          "classic": 68,
+          "bold": 78
+        }
+      },
+      "combination_adjustments": [
+        {
+          "when": {
+            "hair_type": "wavy",
+            "vibe": "textured"
+          },
+          "delta": 6,
+          "reason": "Gelombang alami membuat tekstur crop keluar tanpa usaha berlebih."
+        },
+        {
+          "when": {
+            "face_shape": "round"
+          },
+          "delta": 5,
+          "reason": "Sisi fade rapat dan tekstur atas memberi dimensi vertikal yang seimbang."
+        }
+      ],
+      "why_by_face": {
+        "round": "Sisi samping tipis dipadu tekstur di bagian atas membuat wajah bulat terlihat lebih tirus.",
+        "oblong": "Poni bertekstur di depan menyeimbangkan panjang dahi secara natural.",
+        "default": "Salah satu potongan paling fleksibel untuk tampilan modern yang tidak kaku."
+      },
+      "barber_brief": "Mid/low taper fade di samping, bagian atas dipotong point-cut bertekstur dengan poni pendek di atas alis.",
+      "maintenance": "3–4 minggu sekali",
+      "styling_effort": "Ringan (± 2 menit hair powder / matte clay)"
+    },
+    {
+      "id": "edgar-cut",
+      "name": "Textured Edgar Cut",
+      "category": "Textured & Modern",
+      "tagline": "Poni depan tegas rata dengan sisi fade kontras tinggi",
+      "scores": {
+        "face_shape": {
+          "oblong": 92,
+          "oval": 88,
+          "diamond": 86,
+          "square": 80,
+          "heart": 82,
+          "round": 74
+        },
+        "hair_type": {
+          "straight": 95,
+          "wavy": 86,
+          "curly": 65,
+          "coily": 55
+        },
+        "hair_length": {
+          "very_short": 60,
+          "short": 94,
+          "medium": 86,
+          "long": 68
+        },
+        "vibe": {
+          "clean": 84,
+          "textured": 88,
+          "classic": 55,
+          "bold": 96
+        }
+      },
+      "combination_adjustments": [
+        {
+          "when": {
+            "hair_type": "straight",
+            "vibe": "bold"
+          },
+          "delta": 8,
+          "reason": "Rambut lurus menghasilkan garis poni horizontal yang tajam dan bersih."
+        },
+        {
+          "when": {
+            "hair_type": "curly"
+          },
+          "delta": -15,
+          "reason": "Tekstur ikal kuat sulit membentuk garis poni horizontal khas Edgar tanpa pelurusan."
+        }
+      ],
+      "why_by_face": {
+        "oblong": "Garis poni tegas memendekkan proporsi dahi tinggi secara instan.",
+        "oval": "Memberi karakter street-style yang kuat pada struktur wajah seimbang.",
+        "default": "Potongan berkarakter berani dengan garis depan tajam dan samping bersih."
+      },
+      "barber_brief": "High/mid skin fade di samping, bagian atas bertekstur dengan garis poni dipotong lurus tegas di dahi.",
+      "maintenance": "2–3 minggu sekali",
+      "styling_effort": "Ringan (± 2 menit sea salt spray / matte clay)"
+    },
+    {
+      "id": "messy-quiff",
+      "name": "Textured Messy Quiff",
+      "category": "Textured & Modern",
+      "tagline": "Volume depan terangkat santai dengan tekstur berlayer",
+      "scores": {
+        "face_shape": {
+          "round": 96,
+          "oval": 94,
+          "square": 90,
+          "heart": 84,
+          "diamond": 84,
+          "oblong": 68
+        },
+        "hair_type": {
+          "straight": 86,
+          "wavy": 96,
+          "curly": 84,
+          "coily": 65
+        },
+        "hair_length": {
+          "very_short": 35,
+          "short": 86,
+          "medium": 96,
+          "long": 80
+        },
+        "vibe": {
+          "clean": 78,
+          "textured": 96,
+          "classic": 80,
+          "bold": 84
+        }
+      },
+      "combination_adjustments": [
+        {
+          "when": {
+            "face_shape": "round"
+          },
+          "delta": 7,
+          "reason": "Volume vertikal di bagian depan menciptakan ilusi wajah lebih panjang dan tirus."
+        },
+        {
+          "when": {
+            "face_shape": "oblong"
+          },
+          "delta": -12,
+          "reason": "Tinggi tambahan di bagian depan membuat wajah panjang tampak makin memanjang."
+        }
+      ],
+      "why_by_face": {
+        "round": "Ketinggian terarah di bagian depan memanjangkan siluet wajah bulat secara efektif.",
+        "square": "Tekstur santai melembutkan sudut rahang tegas tanpa kehilangan kesan gagah.",
+        "default": "Memberi volume dinamis yang cocok untuk gaya kasual maupun semi-formal."
+      },
+      "barber_brief": "Low/mid fade di samping, bagian atas disisakan 5–7 cm dengan layering tipis agar mudah diangkat ke atas depan.",
+      "maintenance": "3–4 minggu sekali",
+      "styling_effort": "Sedang (± 3–4 menit blow-dry ringan + matte clay)"
+    },
+    {
+      "id": "modern-spiky-textured",
+      "name": "Textured Spiky Taper",
+      "category": "Textured & Modern",
+      "tagline": "Ujung rambut bertekstur tajam natural, bukan kaku basah",
+      "scores": {
+        "face_shape": {
+          "round": 93,
+          "oval": 90,
+          "square": 88,
+          "diamond": 84,
+          "heart": 82,
+          "oblong": 72
+        },
+        "hair_type": {
+          "straight": 95,
+          "wavy": 86,
+          "curly": 65,
+          "coily": 50
+        },
+        "hair_length": {
+          "very_short": 65,
+          "short": 95,
+          "medium": 82,
+          "long": 60
+        },
+        "vibe": {
+          "clean": 84,
+          "textured": 94,
+          "classic": 68,
+          "bold": 86
+        }
+      },
+      "combination_adjustments": [
+        {
+          "when": {
+            "hair_type": "straight",
+            "face_shape": "round"
+          },
+          "delta": 6,
+          "reason": "Ujung berdiri bertekstur menambah tinggi vertikal pada rambut lurus."
+        }
+      ],
+      "why_by_face": {
+        "round": "Arah rambut ke atas memberi kesan wajah lebih panjang dan segar.",
+        "oval": "Menjaga tampilan energik dan rapi dengan panjang rambut praktis.",
+        "default": "Versi modern dari potongan spiky dengan hasil akhir matte natural."
+      },
+      "barber_brief": "Mid fade di samping, bagian atas ± 3–4 cm dipotong choppy/point-cut agar ujungnya ringan saat diangkat.",
+      "maintenance": "3 minggu sekali",
+      "styling_effort": "Ringan (± 2 menit wax / matte paste)"
+    },
+    {
+      "id": "soft-faux-hawk",
+      "name": "Textured Faux Hawk",
+      "category": "Textured & Modern",
+      "tagline": "Siluet tengah bervolume tanpa mencukur habis sisi seperti mohawk",
+      "scores": {
+        "face_shape": {
+          "round": 94,
+          "oval": 90,
+          "square": 88,
+          "diamond": 82,
+          "heart": 80,
+          "oblong": 68
+        },
+        "hair_type": {
+          "straight": 90,
+          "wavy": 94,
+          "curly": 86,
+          "coily": 78
+        },
+        "hair_length": {
+          "very_short": 50,
+          "short": 92,
+          "medium": 90,
+          "long": 72
+        },
+        "vibe": {
+          "clean": 76,
+          "textured": 92,
+          "classic": 60,
+          "bold": 95
+        }
+      },
+      "combination_adjustments": [
+        {
+          "when": {
+            "vibe": "bold",
+            "face_shape": "round"
+          },
+          "delta": 7,
+          "reason": "Fokus volume di tengah atas menarik pandangan vertikal dan memberi karakter berani."
+        }
+      ],
+      "why_by_face": {
+        "round": "Pusat volume di puncak kepala membantu menyeimbangkan lebar pipi.",
+        "square": "Menambah dinamika vertikal yang selaras dengan rahang tegas.",
+        "default": "Memberi kesan edgy dan berkarakter namun tetap rapi untuk aktivitas sehari-hari."
+      },
+      "barber_brief": "Burst fade atau mid-high fade di sisi, pertahankan panjang lebih tebal di jalur tengah dari depan ke ubun-ubun.",
+      "maintenance": "3 minggu sekali",
+      "styling_effort": "Sedang (± 3 menit matte clay)"
+    },
+    {
+      "id": "low-taper-textured-top",
+      "name": "Low Taper Textured Top",
+      "category": "Textured & Modern",
+      "tagline": "Gradasi halus di jambang & tengkuk dengan atas natural",
+      "scores": {
+        "face_shape": {
+          "oval": 96,
+          "square": 92,
+          "heart": 90,
+          "diamond": 90,
+          "oblong": 88,
+          "round": 86
+        },
+        "hair_type": {
+          "straight": 90,
+          "wavy": 95,
+          "curly": 92,
+          "coily": 88
+        },
+        "hair_length": {
+          "very_short": 55,
+          "short": 92,
+          "medium": 95,
+          "long": 80
+        },
+        "vibe": {
+          "clean": 92,
+          "textured": 94,
+          "classic": 84,
+          "bold": 72
+        }
+      },
+      "combination_adjustments": [
+        {
+          "when": {
+            "vibe": "clean",
+            "hair_length": "medium"
+          },
+          "delta": 6,
+          "reason": "Low taper menjaga bagian jambang dan tengkuk tetap bersih tanpa membuang volume samping."
+        }
+      ],
+      "why_by_face": {
+        "oblong": "Sisi yang tidak terlalu tipis menjaga lebar wajah panjang tetap seimbang.",
+        "diamond": "Gradasi rendah mempertahankan kehalusan di pelipis dan tulang pipi.",
+        "default": "Potongan paling aman dan rapi untuk hampir semua bentuk wajah dan tekstur rambut."
+      },
+      "barber_brief": "Low taper fade khusus di area jambang dan tengkuk (neckline), bagian atas dirapikan dengan gunting bertekstur.",
+      "maintenance": "3–4 minggu sekali",
+      "styling_effort": "Ringan (± 2 menit)"
+    },
+    {
+      "id": "classic-two-block",
+      "name": "Classic Two-Block Cut",
+      "category": "Korean & Layered",
+      "tagline": "Samping dipangkas rapi dengan lapisan atas jatuh lembut",
+      "scores": {
+        "face_shape": {
+          "oval": 96,
+          "heart": 92,
+          "diamond": 92,
+          "oblong": 90,
+          "square": 86,
+          "round": 82
+        },
+        "hair_type": {
+          "straight": 96,
+          "wavy": 92,
+          "curly": 65,
+          "coily": 45
+        },
+        "hair_length": {
+          "very_short": 25,
+          "short": 68,
+          "medium": 98,
+          "long": 88
+        },
+        "vibe": {
+          "clean": 90,
+          "textured": 88,
+          "classic": 84,
+          "bold": 74
+        }
+      },
+      "combination_adjustments": [
+        {
+          "when": {
+            "hair_type": "straight",
+            "hair_length": "medium"
+          },
+          "delta": 7,
+          "reason": "Rambut lurus panjang sedang membuat jatuhnya layer atas terlihat bersih dan ringan."
+        },
+        {
+          "when": {
+            "hair_length": "very_short"
+          },
+          "delta": -25,
+          "reason": "Membutuhkan panjang rambut atas minimal menutup sebagian dahi agar efek two-block terlihat."
+        }
+      ],
+      "why_by_face": {
+        "oval": "Menonjolkan proporsi wajah secara lembut dan rapi khas gaya modern Asia.",
+        "diamond": "Layer atas yang jatuh di pelipis melembutkan tulang pipi yang menonjol.",
+        "default": "Memberi tampilan rapi, muda, dan mudah divariasikan ke belah tengah maupun poni."
+      },
+      "barber_brief": "Bagian bawah samping dan belakang dipangkas rapi (taper/undercut ringan), bagian atas dibiarkan panjang berlayer.",
+      "maintenance": "4–5 minggu sekali",
+      "styling_effort": "Ringan – sedang (± 3 menit blow-dry natural)"
+    },
+    {
+      "id": "comma-hair",
+      "name": "Comma Hair",
+      "category": "Korean & Layered",
+      "tagline": "Poni melengkung halus ke dalam membentuk siluet koma",
+      "scores": {
+        "face_shape": {
+          "oval": 96,
+          "heart": 94,
+          "diamond": 90,
+          "oblong": 90,
+          "square": 80,
+          "round": 76
+        },
+        "hair_type": {
+          "straight": 95,
+          "wavy": 93,
+          "curly": 58,
+          "coily": 38
+        },
+        "hair_length": {
+          "very_short": 20,
+          "short": 55,
+          "medium": 98,
+          "long": 86
+        },
+        "vibe": {
+          "clean": 84,
+          "textured": 90,
+          "classic": 86,
+          "bold": 76
+        }
+      },
+      "combination_adjustments": [
+        {
+          "when": {
+            "face_shape": "heart",
+            "hair_type": "wavy"
+          },
+          "delta": 8,
+          "reason": "Lengkungan poni natural menyamarkan lebar dahi secara halus."
+        },
+        {
+          "when": {
+            "hair_length": "very_short"
+          },
+          "delta": -28,
+          "reason": "Membutuhkan panjang poni sebatas alis/mata agar lengkungan koma bisa terbentuk."
+        }
+      ],
+      "why_by_face": {
+        "heart": "Lengkungan poni depan menyeimbangkan dahi lebar dengan dagu yang lebih tirus.",
+        "oval": "Membingkai bagian atas wajah secara simetris tanpa menutup garis rahang.",
+        "default": "Memberi kesan rapi, lembut, dan modern dengan bingkai poni melengkung."
+      },
+      "barber_brief": "Samping low taper rapi, poni depan disisakan sebatas alis/mata dengan penipisan ujung agar mudah melengkung.",
+      "maintenance": "4–5 minggu sekali",
+      "styling_effort": "Sedang (± 4 menit blow-dry + hair tonic/clay ringan)"
+    },
+    {
+      "id": "curtain-middle-part",
+      "name": "Textured Curtain / Middle Part",
+      "category": "Korean & Layered",
+      "tagline": "Belah tengah berlayer yang membingkai pelipis secara natural",
+      "scores": {
+        "face_shape": {
+          "oval": 95,
+          "diamond": 94,
+          "square": 88,
+          "heart": 88,
+          "oblong": 86,
+          "round": 74
+        },
+        "hair_type": {
+          "straight": 90,
+          "wavy": 97,
+          "curly": 76,
+          "coily": 50
+        },
+        "hair_length": {
+          "very_short": 18,
+          "short": 48,
+          "medium": 96,
+          "long": 94
+        },
+        "vibe": {
+          "clean": 80,
+          "textured": 94,
+          "classic": 86,
+          "bold": 80
+        }
+      },
+      "combination_adjustments": [
+        {
+          "when": {
+            "hair_type": "wavy",
+            "hair_length": "medium"
+          },
+          "delta": 7,
+          "reason": "Gelombang alami memberi jatuhan tirai (curtain) yang bervolume dan tidak lepek."
+        },
+        {
+          "when": {
+            "face_shape": "round",
+            "hair_type": "straight"
+          },
+          "delta": -8,
+          "reason": "Belah tengah datar pada rambut lurus bisa membuat pipi bulat tampak lebih lebar."
+        }
+      ],
+      "why_by_face": {
+        "diamond": "Helai belah tengah mengisi area pelipis sehingga tulang pipi terlihat lebih harmonis.",
+        "square": "Layer yang jatuh di sisi wajah melembutkan sudut rahang tegas.",
+        "default": "Gaya medium klasik-modern dengan gerakan rambut alami yang elegan."
+      },
+      "barber_brief": "Samping scissor taper natural, atas dan depan disisakan panjang sebatas hidung/telinga dengan feathering layer.",
+      "maintenance": "5–6 minggu sekali",
+      "styling_effort": "Sedang (± 3–4 menit sea salt spray / blow-dry)"
+    },
+    {
+      "id": "down-perm-fringe",
+      "name": "Clean Down-Taper Fringe",
+      "category": "Korean & Layered",
+      "tagline": "Poni jatuh rapi ke depan dengan sisi samping kempes bersih",
+      "scores": {
+        "face_shape": {
+          "oblong": 95,
+          "heart": 92,
+          "oval": 92,
+          "diamond": 88,
+          "square": 82,
+          "round": 76
+        },
+        "hair_type": {
+          "straight": 97,
+          "wavy": 85,
+          "curly": 55,
+          "coily": 40
+        },
+        "hair_length": {
+          "very_short": 28,
+          "short": 74,
+          "medium": 96,
+          "long": 82
+        },
+        "vibe": {
+          "clean": 95,
+          "textured": 80,
+          "classic": 82,
+          "bold": 66
+        }
+      },
+      "combination_adjustments": [
+        {
+          "when": {
+            "face_shape": "oblong",
+            "hair_type": "straight"
+          },
+          "delta": 8,
+          "reason": "Poni jatuh rapi menutupi dahi tinggi dan membuat proporsi wajah panjang jauh lebih seimbang."
+        }
+      ],
+      "why_by_face": {
+        "oblong": "Menutup dahi tinggi secara bersih sehingga wajah terlihat lebih proporsional.",
+        "heart": "Melembutkan lebar dahi atas dengan garis poni bertekstur halus.",
+        "default": "Tampilan bersih dan kalem untuk rambut lurus yang sering mengembang di samping."
+      },
+      "barber_brief": "Samping dibuat rapat dan kempes rapi dengan taper halus, poni depan dipotong bertekstur lembut sebatas alis.",
+      "maintenance": "3–4 minggu sekali",
+      "styling_effort": "Ringan (± 2 menit sisir & blow-dry arah depan)"
+    },
+    {
+      "id": "short-wolf-cut",
+      "name": "Short Layered Wolf Cut",
+      "category": "Korean & Layered",
+      "tagline": "Layer bervolume di atas dengan tekstur ringan di tengkuk",
+      "scores": {
+        "face_shape": {
+          "oval": 92,
+          "diamond": 92,
+          "heart": 90,
+          "square": 88,
+          "oblong": 86,
+          "round": 80
+        },
+        "hair_type": {
+          "straight": 84,
+          "wavy": 97,
+          "curly": 90,
+          "coily": 68
+        },
+        "hair_length": {
+          "very_short": 15,
+          "short": 45,
+          "medium": 94,
+          "long": 96
+        },
+        "vibe": {
+          "clean": 62,
+          "textured": 98,
+          "classic": 55,
+          "bold": 94
+        }
+      },
+      "combination_adjustments": [
+        {
+          "when": {
+            "hair_type": "wavy",
+            "vibe": "bold"
+          },
+          "delta": 8,
+          "reason": "Tekstur bergelombang menghidupkan layer bertingkat khas wolf cut secara alami."
+        },
+        {
+          "when": {
+            "hair_length": "short"
+          },
+          "delta": -20,
+          "reason": "Membutuhkan panjang rambut medium hingga panjang untuk membentuk siluet layer belakang."
+        }
+      ],
+      "why_by_face": {
+        "diamond": "Volume layer di sekitar pelipis dan tengkuk menyeimbangkan tulang pipi lebar.",
+        "heart": "Tekstur di bagian bawah wajah menyeimbangkan dagu yang tirus.",
+        "default": "Potongan berkarakter artistik dan bervolume untuk rambut medium-panjang."
+      },
+      "barber_brief": "Shaggy layering bertingkat di mahkota kepala, pertahankan panjang tengkuk (nape) bertekstur ringan dan poni berlayer.",
+      "maintenance": "5–6 minggu sekali",
+      "styling_effort": "Ringan – sedang (± 3 menit sea salt spray / diffuser)"
+    },
+    {
+      "id": "classic-side-part",
+      "name": "Classic Side Part",
+      "category": "Classic & Professional",
+      "tagline": "Belah pinggir rapi yang timeless untuk suasana formal & harian",
+      "scores": {
+        "face_shape": {
+          "oval": 96,
+          "square": 94,
+          "round": 88,
+          "heart": 90,
+          "diamond": 86,
+          "oblong": 82
+        },
+        "hair_type": {
+          "straight": 96,
+          "wavy": 90,
+          "curly": 68,
+          "coily": 52
+        },
+        "hair_length": {
+          "very_short": 40,
+          "short": 86,
+          "medium": 95,
+          "long": 82
+        },
+        "vibe": {
+          "clean": 94,
+          "textured": 68,
+          "classic": 98,
+          "bold": 65
+        }
+      },
+      "combination_adjustments": [
+        {
+          "when": {
+            "vibe": "classic",
+            "hair_type": "straight"
+          },
+          "delta": 7,
+          "reason": "Garis belahan rapi pada rambut lurus memberikan kesan profesional maksimal."
+        }
+      ],
+      "why_by_face": {
+        "square": "Garis belahan asimetris menyelaraskan ketegasan rahang dengan siluet rapi.",
+        "oval": "Proporsi klasik yang selalu terlihat matang dan bersih.",
+        "default": "Pilihan aman dan berkelas untuk acara formal, kerja, maupun sehari-hari."
+      },
+      "barber_brief": "Low/mid scissor taper di samping, panjang atas ± 5–7 cm disesuaikan arah belahan alami tanpa hard-part berlebihan.",
+      "maintenance": "3–4 minggu sekali",
+      "styling_effort": "Sedang (± 3 menit pomade water-based / cream)"
+    },
+    {
+      "id": "textured-side-part",
+      "name": "Modern Textured Side Part",
+      "category": "Classic & Professional",
+      "tagline": "Belah pinggir lebih santai dengan tekstur matte natural",
+      "scores": {
+        "face_shape": {
+          "oval": 95,
+          "square": 92,
+          "round": 90,
+          "heart": 90,
+          "diamond": 88,
+          "oblong": 84
+        },
+        "hair_type": {
+          "straight": 92,
+          "wavy": 95,
+          "curly": 78,
+          "coily": 60
+        },
+        "hair_length": {
+          "very_short": 42,
+          "short": 88,
+          "medium": 95,
+          "long": 82
+        },
+        "vibe": {
+          "clean": 90,
+          "textured": 90,
+          "classic": 92,
+          "bold": 68
+        }
+      },
+      "combination_adjustments": [
+        {
+          "when": {
+            "hair_type": "wavy",
+            "vibe": "classic"
+          },
+          "delta": 6,
+          "reason": "Gelombang alami membuat belah pinggir terlihat lebih hidup dan tidak kaku."
+        }
+      ],
+      "why_by_face": {
+        "round": "Volume asimetris di satu sisi memberi sudut tambahan pada wajah bulat.",
+        "heart": "Menutup sebagian sudut dahi secara natural tanpa kesan terlalu formal.",
+        "default": "Perpaduan pas antara kerapihan klasik dan tekstur santai modern."
+      },
+      "barber_brief": "Mid taper fade di samping, atas disisakan 5–6 cm dengan point-cutting agar tidak terlalu klimis saat disisir.",
+      "maintenance": "3–4 minggu sekali",
+      "styling_effort": "Ringan – sedang (± 2–3 menit matte paste)"
+    },
+    {
+      "id": "classic-pompadour",
+      "name": "Modern Pompadour Taper",
+      "category": "Classic & Professional",
+      "tagline": "Volume depan terangkat penuh ke belakang dengan sisi rapi",
+      "scores": {
+        "face_shape": {
+          "round": 95,
+          "oval": 94,
+          "square": 90,
+          "heart": 82,
+          "diamond": 82,
+          "oblong": 62
+        },
+        "hair_type": {
+          "straight": 92,
+          "wavy": 94,
+          "curly": 74,
+          "coily": 55
+        },
+        "hair_length": {
+          "very_short": 20,
+          "short": 60,
+          "medium": 96,
+          "long": 88
+        },
+        "vibe": {
+          "clean": 88,
+          "textured": 80,
+          "classic": 96,
+          "bold": 88
+        }
+      },
+      "combination_adjustments": [
+        {
+          "when": {
+            "face_shape": "round",
+            "vibe": "classic"
+          },
+          "delta": 8,
+          "reason": "Volume tinggi di depan atas memberikan kontras vertikal kuat untuk wajah bulat."
+        },
+        {
+          "when": {
+            "face_shape": "oblong"
+          },
+          "delta": -16,
+          "reason": "Tinggi pompadour menambah panjang vertikal berlebih pada wajah oblong."
+        }
+      ],
+      "why_by_face": {
+        "round": "Menambah tinggi vertikal signifikan sehingga wajah bulat tampak lebih proporsional.",
+        "square": "Menyeimbangkan rahang lebar dengan volume kokoh di bagian atas.",
+        "default": "Gaya klasik ikonik yang memberikan kesan percaya diri dan berwibawa."
+      },
+      "barber_brief": "Mid/low taper di samping, bagian depan disisakan 7–9 cm bertahap memendek ke arah mahkota belakang.",
+      "maintenance": "3–4 minggu sekali",
+      "styling_effort": "Tinggi (± 5 menit blow-dry + pomade / clay)"
+    },
+    {
+      "id": "slick-back-taper",
+      "name": "Textured Slick Back",
+      "category": "Classic & Professional",
+      "tagline": "Rambut disisir rapi ke belakang dengan siluet bersih",
+      "scores": {
+        "face_shape": {
+          "oval": 95,
+          "square": 94,
+          "round": 88,
+          "diamond": 86,
+          "heart": 80,
+          "oblong": 74
+        },
+        "hair_type": {
+          "straight": 95,
+          "wavy": 90,
+          "curly": 66,
+          "coily": 48
+        },
+        "hair_length": {
+          "very_short": 20,
+          "short": 58,
+          "medium": 95,
+          "long": 92
+        },
+        "vibe": {
+          "clean": 95,
+          "textured": 74,
+          "classic": 96,
+          "bold": 82
+        }
+      },
+      "combination_adjustments": [
+        {
+          "when": {
+            "face_shape": "square",
+            "vibe": "clean"
+          },
+          "delta": 6,
+          "reason": "Membuka seluruh garis wajah dan rahang untuk kesan tegas dan rapi."
+        }
+      ],
+      "why_by_face": {
+        "square": "Menampilkan struktur rahang dan tulang wajah dengan garis siluet bersih.",
+        "oval": "Tampilan dewasa dan rapi yang menonjolkan simetri wajah.",
+        "default": "Gaya klasik rapi yang bisa dibuat klimis maupun natural bertekstur."
+      },
+      "barber_brief": "Low/mid taper fade di samping, atas disisakan minimal 7–8 cm agar mudah diarahkan ke belakang tanpa mencuat.",
+      "maintenance": "3–4 minggu sekali",
+      "styling_effort": "Sedang – tinggi (± 4 menit blow-dry ke belakang + pomade/cream)"
+    },
+    {
+      "id": "gentleman-scissor-cut",
+      "name": "Gentleman Scissor Cut",
+      "category": "Classic & Professional",
+      "tagline": "Potongan gunting penuh tanpa clipper tipis di samping",
+      "scores": {
+        "face_shape": {
+          "oval": 95,
+          "oblong": 92,
+          "diamond": 92,
+          "square": 90,
+          "heart": 90,
+          "round": 82
+        },
+        "hair_type": {
+          "straight": 94,
+          "wavy": 94,
+          "curly": 82,
+          "coily": 65
+        },
+        "hair_length": {
+          "very_short": 35,
+          "short": 82,
+          "medium": 96,
+          "long": 90
+        },
+        "vibe": {
+          "clean": 90,
+          "textured": 82,
+          "classic": 98,
+          "bold": 60
+        }
+      },
+      "combination_adjustments": [
+        {
+          "when": {
+            "face_shape": "oblong",
+            "vibe": "classic"
+          },
+          "delta": 7,
+          "reason": "Sisi samping yang dipotong dengan gunting menjaga ketebalan alami sehingga wajah panjang tidak terlihat kurus."
+        }
+      ],
+      "why_by_face": {
+        "oblong": "Ketebalan alami di pelipis memberi keseimbangan lebar pada wajah panjang.",
+        "diamond": "Mengisi area pelipis dengan halus sehingga tulang pipi terlihat lebih lembut.",
+        "default": "Potongan klasik halus yang tumbuh memanjang dengan sangat natural."
+      },
+      "barber_brief": "Full scissor-over-comb taper di samping dan belakang, panjang atas disesuaikan belahan atau tekstur natural.",
+      "maintenance": "4–6 minggu sekali",
+      "styling_effort": "Ringan – sedang (± 3 menit hair cream / light pomade)"
+    },
+    {
+      "id": "combat-flat-top",
+      "name": "Modern Tapered Flat Top",
+      "category": "Classic & Professional",
+      "tagline": "Bagian atas rata horizontal dengan sudut tegas",
+      "scores": {
+        "face_shape": {
+          "round": 92,
+          "oval": 90,
+          "square": 84,
+          "heart": 80,
+          "diamond": 82,
+          "oblong": 64
+        },
+        "hair_type": {
+          "straight": 90,
+          "wavy": 82,
+          "curly": 88,
+          "coily": 94
+        },
+        "hair_length": {
+          "very_short": 75,
+          "short": 94,
+          "medium": 80,
+          "long": 60
+        },
+        "vibe": {
+          "clean": 90,
+          "textured": 62,
+          "classic": 88,
+          "bold": 92
+        }
+      },
+      "combination_adjustments": [
+        {
+          "when": {
+            "hair_type": "coily",
+            "face_shape": "round"
+          },
+          "delta": 8,
+          "reason": "Tekstur rapat menopang bidang atas rata dan memberi sudut tegas pada wajah bulat."
+        }
+      ],
+      "why_by_face": {
+        "round": "Sudut datar tegas di bagian atas menyeimbangkan kontur pipi yang lembut.",
+        "oval": "Siluet geometris klasik yang rapi dan berkarakter.",
+        "default": "Gaya retro tegas yang cocok untuk rambut tebal berdiri atau ikal rapat."
+      },
+      "barber_brief": "High/mid fade di samping, bagian atas dipotong rata datar (flat-top) dengan sudut samping rapi.",
+      "maintenance": "2–3 minggu sekali",
+      "styling_effort": "Ringan (± 2 menit)"
+    },
+    {
+      "id": "curly-fringe-fade",
+      "name": "Curly Fringe with Low Fade",
+      "category": "Wavy, Curly & Expressive",
+      "tagline": "Poni ikal natural jatuh ke depan dengan sisi fade rapi",
+      "scores": {
+        "face_shape": {
+          "oblong": 94,
+          "heart": 92,
+          "oval": 94,
+          "diamond": 90,
+          "square": 88,
+          "round": 86
+        },
+        "hair_type": {
+          "straight": 45,
+          "wavy": 90,
+          "curly": 98,
+          "coily": 92
+        },
+        "hair_length": {
+          "very_short": 30,
+          "short": 82,
+          "medium": 96,
+          "long": 84
+        },
+        "vibe": {
+          "clean": 84,
+          "textured": 98,
+          "classic": 68,
+          "bold": 86
+        }
+      },
+      "combination_adjustments": [
+        {
+          "when": {
+            "hair_type": "curly"
+          },
+          "delta": 8,
+          "reason": "Memaksimalkan pola ikal alami tanpa perlu meluruskan atau menata rumit."
+        },
+        {
+          "when": {
+            "hair_type": "straight"
+          },
+          "delta": -30,
+          "reason": "Membutuhkan tekstur ikal atau keriting alami agar bentuk fringe terbentuk."
+        }
+      ],
+      "why_by_face": {
+        "oblong": "Poni ikal menutup dahi dan memberi volume lebar yang proporsional.",
+        "square": "Tekstur ikal lembut di depan melembutkan sudut rahang tegas.",
+        "default": "Menonjolkan karakter rambut ikal/keriting secara rapi dan modern."
+      },
+      "barber_brief": "Low/mid taper fade di samping, pertahankan volume ikal di atas dengan layering ringan agar tidak mengembang ke samping.",
+      "maintenance": "3–4 minggu sekali",
+      "styling_effort": "Ringan (± 2 menit leave-in conditioner / curl cream)"
+    },
+    {
+      "id": "modern-mullet-taper",
+      "name": "Modern Taper Mullet",
+      "category": "Wavy, Curly & Expressive",
+      "tagline": "Sisi pelipis bersih dengan tekstur atas & belakang memanjang",
+      "scores": {
+        "face_shape": {
+          "oval": 94,
+          "diamond": 92,
+          "heart": 90,
+          "square": 88,
+          "round": 84,
+          "oblong": 80
+        },
+        "hair_type": {
+          "straight": 86,
+          "wavy": 96,
+          "curly": 94,
+          "coily": 84
+        },
+        "hair_length": {
+          "very_short": 20,
+          "short": 58,
+          "medium": 95,
+          "long": 92
+        },
+        "vibe": {
+          "clean": 66,
+          "textured": 96,
+          "classic": 52,
+          "bold": 98
+        }
+      },
+      "combination_adjustments": [
+        {
+          "when": {
+            "vibe": "bold",
+            "hair_type": "wavy"
+          },
+          "delta": 8,
+          "reason": "Gelombang alami memberi dimensi tajam di bagian belakang dan puncak kepala."
+        }
+      ],
+      "why_by_face": {
+        "oval": "Memberi siluet ekspresif modern dengan bagian samping tetap terkontrol.",
+        "diamond": "Volume di tengkuk dan puncak kepala menyeimbangkan tulang pipi lebar.",
+        "default": "Pilihan paling ikonik untuk tampilan ekspresif dan anti-mainstream."
+      },
+      "barber_brief": "Taper fade di area pelipis/depan telinga saja, biarkan bagian belakang memanjang berlayer dan atas bertekstur.",
+      "maintenance": "4 minggu sekali",
+      "styling_effort": "Ringan – sedang (± 3 menit sea salt spray / matte clay)"
+    },
+    {
+      "id": "burst-fade-mohawk",
+      "name": "Burst Fade Textured Mohawk",
+      "category": "Wavy, Curly & Expressive",
+      "tagline": "Gradasi melingkar di sekitar telinga dengan puncak bertekstur",
+      "scores": {
+        "face_shape": {
+          "round": 93,
+          "oval": 92,
+          "square": 90,
+          "diamond": 85,
+          "heart": 82,
+          "oblong": 70
+        },
+        "hair_type": {
+          "straight": 86,
+          "wavy": 94,
+          "curly": 96,
+          "coily": 94
+        },
+        "hair_length": {
+          "very_short": 48,
+          "short": 92,
+          "medium": 92,
+          "long": 76
+        },
+        "vibe": {
+          "clean": 76,
+          "textured": 94,
+          "classic": 50,
+          "bold": 98
+        }
+      },
+      "combination_adjustments": [
+        {
+          "when": {
+            "hair_type": "curly",
+            "vibe": "bold"
+          },
+          "delta": 8,
+          "reason": "Ikal di jalur tengah terlihat kontras dan bersih dengan burst fade di sekitar telinga."
+        }
+      ],
+      "why_by_face": {
+        "round": "Siluet memusat di tengah atas membantu wajah bulat tampak lebih panjang.",
+        "square": "Garis melingkar burst fade menambah dinamika pada struktur rahang kotak.",
+        "default": "Tampilan atletis dan berani dengan gradasi melingkar presisi di telinga."
+      },
+      "barber_brief": "Burst fade melingkar di sekitar telinga hingga tengkuk, pertahankan lebar jalur atas bertekstur.",
+      "maintenance": "2–3 minggu sekali",
+      "styling_effort": "Ringan (± 2 menit curl cream / matte clay)"
+    },
+    {
+      "id": "curly-high-top-taper",
+      "name": "Curly High-Top Taper",
+      "category": "Wavy, Curly & Expressive",
+      "tagline": "Volume ikal tegak di atas dengan gradasi sisi bersih",
+      "scores": {
+        "face_shape": {
+          "round": 96,
+          "oval": 92,
+          "square": 90,
+          "diamond": 84,
+          "heart": 82,
+          "oblong": 64
+        },
+        "hair_type": {
+          "straight": 35,
+          "wavy": 75,
+          "curly": 95,
+          "coily": 98
+        },
+        "hair_length": {
+          "very_short": 45,
+          "short": 92,
+          "medium": 94,
+          "long": 78
+        },
+        "vibe": {
+          "clean": 88,
+          "textured": 92,
+          "classic": 76,
+          "bold": 92
+        }
+      },
+      "combination_adjustments": [
+        {
+          "when": {
+            "hair_type": "coily",
+            "face_shape": "round"
+          },
+          "delta": 8,
+          "reason": "Ketinggian alami ikal rapat menyeimbangkan proporsi wajah bulat secara optimal."
+        },
+        {
+          "when": {
+            "hair_type": "straight"
+          },
+          "delta": -35,
+          "reason": "Membutuhkan tekstur ikal/coily alami agar volume atas berdiri rapi."
+        }
+      ],
+      "why_by_face": {
+        "round": "Menambah ketinggian vertikal yang kuat untuk membuat wajah bulat lebih proporsional.",
+        "oval": "Menonjolkan tekstur ikal alami dengan garis sisi yang sangat rapi.",
+        "default": "Potongan ikonik untuk rambut ikal/keriting rapat dengan siluet tegak bersih."
+      },
+      "barber_brief": "Mid/high taper fade di samping dengan line-up tajam, rapikan puncak ikal membentuk siluet rata atau sedikit membulat.",
+      "maintenance": "2–3 minggu sekali",
+      "styling_effort": "Ringan (± 2 menit curl sponge / leave-in moisture)"
+    },
+    {
+      "id": "wavy-bro-flow",
+      "name": "Medium Wavy Flow (Bro Flow)",
+      "category": "Wavy, Curly & Expressive",
+      "tagline": "Rambut medium disisir santai ke belakang telinga",
+      "scores": {
+        "face_shape": {
+          "oval": 95,
+          "square": 94,
+          "diamond": 92,
+          "oblong": 90,
+          "heart": 88,
+          "round": 78
+        },
+        "hair_type": {
+          "straight": 84,
+          "wavy": 98,
+          "curly": 86,
+          "coily": 55
+        },
+        "hair_length": {
+          "very_short": 15,
+          "short": 40,
+          "medium": 92,
+          "long": 96
+        },
+        "vibe": {
+          "clean": 76,
+          "textured": 94,
+          "classic": 88,
+          "bold": 82
+        }
+      },
+      "combination_adjustments": [
+        {
+          "when": {
+            "hair_type": "wavy",
+            "hair_length": "long"
+          },
+          "delta": 8,
+          "reason": "Gelombang alami menciptakan alur jatuh ke belakang yang effortless."
+        }
+      ],
+      "why_by_face": {
+        "square": "Alur rambut ke belakang melembutkan garis rahang tegas tanpa kehilangan kesan dewasa.",
+        "diamond": "Volume samping belakang menyeimbangkan tulang pipi dan dagu.",
+        "default": "Gaya santai berkelas untuk rambut medium-panjang yang tidak ingin dipotong terlalu pendek."
+      },
+      "barber_brief": "Scissor layering penuh untuk mengurangi berat ujung rambut tanpa clipper fade tinggi, rapikan area tengkuk secara natural.",
+      "maintenance": "5–6 minggu sekali",
+      "styling_effort": "Ringan (± 2 menit sea salt spray / light cream)"
+    },
+    {
+      "id": "afro-taper-fade",
+      "name": "Rounded Afro Taper Fade",
+      "category": "Wavy, Curly & Expressive",
+      "tagline": "Siluet ikal membulat natural dengan jambang & tengkuk bersih",
+      "scores": {
+        "face_shape": {
+          "oval": 95,
+          "oblong": 92,
+          "diamond": 90,
+          "square": 88,
+          "heart": 86,
+          "round": 76
+        },
+        "hair_type": {
+          "straight": 25,
+          "wavy": 68,
+          "curly": 94,
+          "coily": 98
+        },
+        "hair_length": {
+          "very_short": 40,
+          "short": 86,
+          "medium": 96,
+          "long": 90
+        },
+        "vibe": {
+          "clean": 86,
+          "textured": 95,
+          "classic": 84,
+          "bold": 86
+        }
+      },
+      "combination_adjustments": [
+        {
+          "when": {
+            "hair_type": "coily",
+            "face_shape": "oblong"
+          },
+          "delta": 7,
+          "reason": "Siluet membulat menambah lebar visual yang menyeimbangkan wajah panjang."
+        }
+      ],
+      "why_by_face": {
+        "oblong": "Volume membulat di sisi dan atas membuat wajah panjang terlihat lebih seimbang.",
+        "oval": "Menampilkan bentuk ikal alami yang terawat dan rapi di bagian tepi.",
+        "default": "Menjaga keaslian tekstur ikal dengan garis jambang dan tengkuk tetap bersih."
+      },
+      "barber_brief": "Low taper fade khusus di jambang dan tengkuk, bentuk siluet ikal atas dengan gunting bebas (freehand shaping).",
+      "maintenance": "3–4 minggu sekali",
+      "styling_effort": "Ringan (± 2 menit pick comb + leave-in conditioner)"
+    },
+    {
+      "id": "drop-fade-curly-top",
+      "name": "Drop Fade Curly Top",
+      "category": "Wavy, Curly & Expressive",
+      "tagline": "Gradasi menurun mengikuti kontur kepala dengan ikal bervolume",
+      "scores": {
+        "face_shape": {
+          "round": 94,
+          "oval": 94,
+          "square": 92,
+          "heart": 86,
+          "diamond": 86,
+          "oblong": 74
+        },
+        "hair_type": {
+          "straight": 40,
+          "wavy": 88,
+          "curly": 97,
+          "coily": 95
+        },
+        "hair_length": {
+          "very_short": 42,
+          "short": 90,
+          "medium": 95,
+          "long": 80
+        },
+        "vibe": {
+          "clean": 88,
+          "textured": 96,
+          "classic": 70,
+          "bold": 88
+        }
+      },
+      "combination_adjustments": [
+        {
+          "when": {
+            "hair_type": "curly",
+            "vibe": "clean"
+          },
+          "delta": 7,
+          "reason": "Drop fade menjaga area belakang telinga dan leher tetap super bersih sementara ikal atas tetap hidup."
+        }
+      ],
+      "why_by_face": {
+        "round": "Sisi samping ramping dengan volume ikal atas membantu wajah bulat tampak lebih panjang.",
+        "square": "Gradasi melengkung drop fade selaras dengan kontur rahang tegas.",
+        "default": "Perpaduan gradasi samping presisi dan tekstur ikal alami di bagian atas."
+      },
+      "barber_brief": "Mid drop fade yang melengkung turun di belakang telinga, bagian atas dirapikan mengikuti pola ikal alami.",
+      "maintenance": "3 minggu sekali",
+      "styling_effort": "Ringan (± 2 menit curl cream)"
+    }
+  ]
+}
